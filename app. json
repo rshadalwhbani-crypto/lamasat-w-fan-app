@@ -1,0 +1,19 @@
+here{
+  "expo": {
+    "name": "لمسات وفن",
+    "slug": "lamasat-w-fan-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lamasatwfan.app"
+    },
+    "android": {
+      "package": "com.lamasatwfan.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    }
+  }
+}
